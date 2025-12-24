@@ -1,0 +1,6 @@
+Timestamp,Product_ID,Product_Name,Category,Current_Price,Target_Price,Alert_Triggered
+2025-12-23 22:39:01,Product_1,Data Minded T-Shirt,Apparel,895.1,900.0,Yes
+2025-12-23 22:39:47,Product_3,Amazon Basics USB-C to USB-A Cable,Electronics,403.2,405.0,Yes
+2025-12-23 22:40:27,Product_5,AmazonBasics Wireless Keyboard,Electronics,2520.55,12.0,No
+2025-12-23 22:40:56,Product_7,Sony WH-1000XM4 Headphones,Electronics,4450.94,280.0,No
+2025-12-23 22:41:27,Product_9,Anker USB C Hub Adapter,Electronics,1401.97,1405.0,Yes
